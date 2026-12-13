@@ -73,7 +73,7 @@ The config file is `%LOCALAPPDATA%\clipjournal\config.ini`. It is created on fir
 
 **Storage:** entries are kept in `items\<unix-ms>_<hash>[_pin].<txt|png|files>`. If you copy the same content again, the existing entry moves to the top instead of being duplicated. History is stored **unencrypted**.
 
-**Privacy:** clipjournal has no network code, so nothing you copy ever leaves your machine. It reads the keyboard only to detect its own hotkey.
+**Privacy:** clipjournal has no network code, so nothing you copy ever leaves your machine. It reads the keyboard only to detect its own hotkey. Details are in the [privacy policy](PRIVACY.md).
 
 **Known limits:**
 - Auto-paste can't reach windows running as administrator, because Windows (UIPI) blocks simulated input. clipjournal detects this, shows a notification and leaves the item on the clipboard, so press Ctrl+V yourself (or run clipjournal as administrator too).
